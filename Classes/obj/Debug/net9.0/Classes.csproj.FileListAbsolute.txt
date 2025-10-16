@@ -1,0 +1,14 @@
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.AssemblyInfoInputs.cache
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.AssemblyInfo.cs
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.csproj.CoreCompileInputs.cache
+C:\Users\zinov\source\repos\Classes\bin\Debug\net9.0\Classes.exe
+C:\Users\zinov\source\repos\Classes\bin\Debug\net9.0\Classes.deps.json
+C:\Users\zinov\source\repos\Classes\bin\Debug\net9.0\Classes.runtimeconfig.json
+C:\Users\zinov\source\repos\Classes\bin\Debug\net9.0\Classes.dll
+C:\Users\zinov\source\repos\Classes\bin\Debug\net9.0\Classes.pdb
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.dll
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\refint\Classes.dll
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.pdb
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\Classes.genruntimeconfig.cache
+C:\Users\zinov\source\repos\Classes\obj\Debug\net9.0\ref\Classes.dll
